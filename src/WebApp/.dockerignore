@@ -1,0 +1,17 @@
+.git
+.gitignore
+.gitmodules
+**/bin/
+**/obj/
+**/.vs/
+**/.vscode/
+**/node_modules/
+**/*.user
+**/*.suo
+**/TestResults/
+**/publish/
+README.md
+docs/
+src/AppHost/
+src/ClientApp/
+src/HybridApp/

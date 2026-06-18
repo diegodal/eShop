@@ -1,0 +1,25 @@
+.git
+.gitignore
+.gitmodules
+**/bin/
+**/obj/
+**/.vs/
+**/.vscode/
+**/node_modules/
+**/*.user
+**/*.suo
+**/TestResults/
+**/artifacts/
+# Exclude other services - only include what Identity.API needs
+src/Basket.API/
+src/Catalog.API/
+src/Ordering.API/
+src/OrderProcessor/
+src/PaymentProcessor/
+src/Webhooks.API/
+src/WebhookClient/
+src/WebApp/
+src/ClientApp/
+src/HybridApp/
+src/AppHost/
+src/eShop.AppHost/

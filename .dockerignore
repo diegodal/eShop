@@ -1,0 +1,15 @@
+.git
+.gitignore
+.gitmodules
+**/bin/
+**/obj/
+**/.vs/
+**/.vscode/
+**/node_modules/
+**/*.user
+**/*.suo
+**/TestResults/
+tests/
+src/ClientApp/
+src/HybridApp/
+src/eShop.AppHost/

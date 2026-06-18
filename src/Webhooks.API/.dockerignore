@@ -1,0 +1,16 @@
+.git
+.gitmodules
+.gitignore
+**/bin/
+**/obj/
+**/.vs/
+**/.vscode/
+**/TestResults/
+**/*.user
+**/*.suo
+**/node_modules/
+**/Dockerfile*
+**/.dockerignore
+**/DOCKER.md
+README.md
+docs/

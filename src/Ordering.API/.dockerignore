@@ -1,0 +1,13 @@
+.git
+.gitignore
+.gitmodules
+**/bin/
+**/obj/
+**/.vs/
+**/.vscode/
+**/TestResults/
+**/*.user
+**/*.suo
+**/node_modules/
+**/.env
+**/DOCKER.md
